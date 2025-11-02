@@ -1,0 +1,38 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.upload-container {
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.previews {
+  display: flex;
+  gap: 20px;
+}
+
+.preview {
+  display: flex;
+  flex-direction: column;
+}
+
+.preview img,
+.preview video {
+  max-width: 300px;
+  max-height: 300px;
+  margin-top: 20px;
+}
